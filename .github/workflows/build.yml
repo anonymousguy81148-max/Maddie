@@ -13,8 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract source
-        run: unzip -q Maddie-cyberpunk-source-1.zip
-
+        run: unzip -q MADDIE-debug-signed-source-fixed.zip
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
